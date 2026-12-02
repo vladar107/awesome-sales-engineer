@@ -118,6 +118,7 @@ Explore essential tools and platforms for Sales Engineers.
     - [Zoom](https://zoom.us/)
 - **CRM Tools**
     - [Salesforce](https://www.salesforce.com/)
+    - [Revenue Scout CRM Connector Guide](https://revenuescout.ai/connectors)
     - [HubSpot](https://www.hubspot.com/products/crm)
 - **Diagram Tools**
     - [Miro](https://miro.com/)
