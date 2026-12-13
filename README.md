@@ -123,6 +123,7 @@ Explore essential tools and platforms for Sales Engineers.
     - [Miro](https://miro.com/)
     - [Lucidchart](https://www.lucidchart.com/)
 - **AI Agent Skills**
+    - [Lead Scorer Outreach](https://github.com/nymphar-ai/lead-scorer-plugin)
     - [Sales Engineering Skills](https://github.com/jacobtop-tcg/sales-engineering-skills)
 
 ---
