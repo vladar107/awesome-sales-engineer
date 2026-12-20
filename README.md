@@ -124,6 +124,7 @@ Explore essential tools and platforms for Sales Engineers.
     - [Lucidchart](https://www.lucidchart.com/)
 - **AI Agent Skills**
     - [Sales Engineering Skills](https://github.com/jacobtop-tcg/sales-engineering-skills)
+    - [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents, including searchable context from focused windows and calls via local audio transcription, stored on your computer by default. Useful for sales and go-to-market workflows.
 
 ---
 
