@@ -126,6 +126,8 @@ Explore essential tools and platforms for Sales Engineers.
     - [Sales Engineering Skills](https://github.com/jacobtop-tcg/sales-engineering-skills)
 
 ---
+- **Sales Engagement & Outbound Research**
+    - [Autotouch AI](https://www.autotouch.ai/) - AI-first B2B sales engagement platform with Research Tables, 5-provider verified email and mobile waterfall enrichment, multichannel sequences (email, LinkedIn, 6-line parallel & power dialer), 2-way Attio & HubSpot sync, and Connected Apps MCP.
 
 ## Career Development
 
