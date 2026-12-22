@@ -124,6 +124,8 @@ Explore essential tools and platforms for Sales Engineers.
     - [Lucidchart](https://www.lucidchart.com/)
 - **AI Agent Skills**
     - [Sales Engineering Skills](https://github.com/jacobtop-tcg/sales-engineering-skills)
+- **Outbound SDR & Pipeline**
+    - [Uplift Sales](https://upliftsales.com.au) - Outsourced B2B SDR agency helping technology companies build outbound sales pipeline.
 
 ---
 
