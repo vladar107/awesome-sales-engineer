@@ -123,6 +123,7 @@ Explore essential tools and platforms for Sales Engineers.
     - [Miro](https://miro.com/)
     - [Lucidchart](https://www.lucidchart.com/)
 - **AI Agent Skills**
+    - [traxy](https://github.com/traxy-ai/traxy-plugin) - AI GTM engine for B2B teams with agent skills, CLI, and OAuth remote MCP server (`https://api.traxy.ai/api/v1/mcp`) to find B2B leads, run ICP prospecting MCP workflows, and automate LinkedIn and email outbound.
     - [Sales Engineering Skills](https://github.com/jacobtop-tcg/sales-engineering-skills)
 
 ---
