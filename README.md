@@ -124,6 +124,8 @@ Explore essential tools and platforms for Sales Engineers.
     - [Lucidchart](https://www.lucidchart.com/)
 - **AI Agent Skills**
     - [Sales Engineering Skills](https://github.com/jacobtop-tcg/sales-engineering-skills)
+- **Digital Business Card & Video Tools**
+    - [Shorts Evolve](https://shortsevolve.com/)
 
 ---
 
