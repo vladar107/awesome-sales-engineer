@@ -117,6 +117,7 @@ Explore essential tools and platforms for Sales Engineers.
     - [Demodesk](https://www.demodesk.com/)
     - [Zoom](https://zoom.us/)
 - **CRM Tools**
+    - [obop](https://github.com/SpaceCorps/obop)
     - [Salesforce](https://www.salesforce.com/)
     - [HubSpot](https://www.hubspot.com/products/crm)
 - **Diagram Tools**
